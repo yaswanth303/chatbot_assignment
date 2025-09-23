@@ -187,17 +187,19 @@ API Root: http://localhost:8000
 
 ### Procedure Start/Use the Application
 
-# 1.Document Processing :
+#### 1.Document Processing :
 When you run test_scripts/document_processing.py, you give it a folder that has PDF files. The script reads each PDF, pulls out the text, and creates a JSON file for it. In the JSON, every header from the PDF becomes a key, and the text under that header becomes the value. The output is saved in a folder of JSON files, one per PDF.
 
-# 2.Chunking, Ingestion:
+#### 2.Chunking, Ingestion:
 When you run test_script/data_ingest.py, it reads the data from a JSON file. The script breaks the text into smaller chunks, creates metadata for those chunks, generates embeddings, and then pushes the processed data into the PostgreSQL database.
 
-# 3. Ask the question in OpenwebUI Chat window:
+#### 3. Ask the question in OpenwebUI Chat window:
 
 After all the setup is completed, you can open Open WebUI and start asking questions. It will use the processed PDFs, metadata, and embeddings stored in the database to provide relevant answers.
 
+#### 4. Evalution of results thorugh ragas:
 
+Evaluation data is provided in `/data/eval_dataset_ref.json`, and running `evaluation_raga.py` will generate the results.
 
 
 ## 🙏 Acknowledgments
