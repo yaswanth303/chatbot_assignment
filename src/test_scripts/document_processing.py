@@ -5,7 +5,7 @@ from docling_core.types.doc import ImageRefMode
 import json 
 from utils import extract_headers_and_text
 # Provide your actual token here
-# login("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")
+
 folder_path = "./data/input_documents"
 
 for r,d,f in os.walk(folder_path):
