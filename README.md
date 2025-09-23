@@ -39,14 +39,14 @@ https://github.com/yaswanth303/chatbot_assignment.git
 ### 2️⃣ **Ollama Setup**
 This repository demonstrates how to run **Ollama** using Docker Compose.
 
-# Start Ollama server using Docker Compose
+Start Ollama server using Docker Compose
 
 ```bash
 cd src\ollama_setup
 docker-compose up -d
 ```
 
-# Verify the container is running
+Verify the container is running
 
 ```bash
 docker ps
@@ -73,14 +73,14 @@ Use these endpoints with any HTTP client (e.g., curl, Postman, or your Python/JS
 ### 3️⃣ **PostgreSQL database with pgvector Setup**
 This repository demonstrates how to run a **PostgreSQL database with pgvector** extension using Docker Compose, suitable for storing vector embeddings (e.g., from LLMs or sentence transformers).
 
-# Start PostgreSQL with pgvector using Docker Compose
+Start PostgreSQL with pgvector using Docker Compose
 
 ```bash
 cd src\pg_db_setup
 docker-compose up -d
 ```
 
-# Verify the container is running
+Verify the container is running
 
 ```bash
 docker ps
@@ -113,14 +113,14 @@ This repository demonstrates how to run **Arize Phoenix** using Docker Compose.
 Phoenix is an open-source observability platform for LLMs and generative AI applications.
 
 
-# Start Arize Phoenix server using Docker Compose
+Start Arize Phoenix server using Docker Compose
 
 ```bash
 cd src\pg_db_setup
 docker-compose up -d
 ```
 
-# Verify the container is running
+Verify the container is running
 
 ```bash
 docker ps
